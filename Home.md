@@ -86,4 +86,4 @@ The above command will publish on the topic `acquire_images` [[ug_stereomatcher/
 
 After matching and generating the point cloud, one should get something like the image below (this snapshot is from the CloPeMa robot at the University of Glasgow). However, one can start rviz and add a plugin that listens to the point cloud topic in order to visualise the point cloud (More info [here](http://answers.ros.org/question/41702/how-to-show-point-cloud2-on-rviz/))
 
-<image>
+![Point cloud in RVIZ](https://raw.githubusercontent.com/wiki/gerac83/ug_stereomatcher/img1.png)
